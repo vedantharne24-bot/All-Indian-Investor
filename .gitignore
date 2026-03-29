@@ -1,0 +1,12 @@
+# Node
+node_modules/
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+portfolio_db.json
+
+# Mac
+.DS_Store
