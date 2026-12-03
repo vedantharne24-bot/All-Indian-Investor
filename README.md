@@ -77,7 +77,7 @@ pip install -r requirements.txt
 Rename the `.env.example` file to `.env` in the root backend directory. Add the evaluation API key provided in our submission notes.
 
 ```env
-AIzaSyBLbEqyLTNBjO7sSG_D_hjNE_sh0RgH0r8
+GEMINI_API_KEY=your_key_here
 ```
 
 > **🚨 Important Note Regarding API Quotas:**
